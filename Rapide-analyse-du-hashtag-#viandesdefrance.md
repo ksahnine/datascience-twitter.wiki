@@ -1,7 +1,7 @@
 ## Période
 Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
 
-## Analyse très succincte
+## En bref
 - A l'origine, `#viandesdefrance` est une opération de communication sur les réseaux sociaux soutenue par le Gouvernement et destinée à promouvoir les filières d'élevage
 - Le hashtag est détourné par d'un nombre très restreint de militants pro vegan (*GoVegan*) mais extrêmement actifs, en particulier les comptes suivants qui twittent et se retwittent mutuellement : 
   - `@MarieC_Vegan`
