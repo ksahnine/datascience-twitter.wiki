@@ -33,6 +33,8 @@ Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
 ## Courbe des tweets
 [![Courbe des tweets](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/hashtag_vdf.png)](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/hashtag_vdf.png)
 
+Noter le pic brutal du 25 Août 11h00. Il suggère un *tweet storm* organisé et coordonné. On verra plus loin qu'il est initié par des comptes pro vegan.
+
 ## Les 5 photos les plus diffusées
 ```
 |---------+-------------------------------------------------|
@@ -179,3 +181,14 @@ Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
 |  31       | 76           | cloyann        |
 |-----------+--------------+----------------|
 ```
+
+## Distribution des tweets par canal
+
+### iPhone
+[![Courbe des tweets / iPhone](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/vdf_iphone.png)](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/vdf_iphone.png)
+
+### Android
+[![Courbe des tweets / Android](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/vdf_android.png)](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/vdf_android.png)
+
+### Web
+[![Courbe des tweets / Web](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/vdf_web.png)](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/vdf_web.png)
