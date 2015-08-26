@@ -10,7 +10,7 @@ Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
   - `@Inachiveg`
   - `@Fredbouba`
   - `@VeganKings`
-- le graphe orienté entre les 15 comptes ayant le plus twitté et les plus influents est caricatural
+- le graphe orienté entre les 15 comptes ayant le plus twitté et les plus influents est caricatural<br />
 [![Graphe twittos](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/graph_lvf.png)](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/graph_lvf.png)
   - d'un côté le compte de Stéphane Le Foll, Ministre de l'Agriculture
   - de l'autre la cohorte de compte pro vegan
