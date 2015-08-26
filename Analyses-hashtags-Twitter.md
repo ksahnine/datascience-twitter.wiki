@@ -1,0 +1,157 @@
+# Analyse du hashtag `#viandesdefrance`
+
+## Période
+Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
+
+## Stats
+- Nb tweets : `9855`
+- Nb twittos : `1890`
+- Ratio : 5,2 tweets par utilisateur (c'est beaucoup...)
+- Canaux les plus utilisés :
+|-------+----------------------------|
+|  Nb   | Source                     |
+|-------+----------------------------|
+|  4545 | Twitter Web Client         |
+|  2510 | Twitter for iPhone         |
+|  1796 | Twitter for Android        |
+|  322  | Twitter for iPad           |
+|  157  | Twitter for Windows Phone  |
+|-------+----------------------------|
+
+## Courbe des tweets
+![Courbe des tweets](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/hashtag_vdf.png)
+
+## Les 20 sentiments dominants
+```
+|-------+---------------------|
+|  Nb   | Hashtag             |
+|-------+---------------------|
+|  9865 | viandesdefrance     |
+|  1782 | govegan             |
+|  1300 | eleveurs            |
+|  1180 | vegan               |
+|  864  | fnsea               |
+|  837  | farm24              |
+|  787  | farm365             |
+|  675  | cop21               |
+|  530  | mort                |
+|  360  | think               |
+|  284  | adp2015             |
+|  264  | elevage             |
+|  235  | cadavresdefrance    |
+|  215  | choice              |
+|  207  | animaux             |
+|  202  | animalrights        |
+|  157  | adp                 |
+|  136  | confpaysanne        |
+|  124  | plansoutienelevage  |
+|  122  | viandesouffrance    |
+|-------+---------------------|
+```
+
+## Les 15 comptes les plus retweetés
+```
+|------------+--------------+-----------------|
+|  Nb_rtweet | Nb_Followers | Compte          |
+|------------+--------------+-----------------|
+|  1123      | 134          | MarieC_Vegan    |
+|  670       | 2078         | VeganKings      |
+|  506       | 671          | Veganitosaurux  |
+|  446       | 658          | Fredbouba       |
+|  322       | 299          | Maissane1993    |
+|  309       | 657          | AlexAumkara     |
+|  298       | 615          | wevegan         |
+|  272       | 59130        | SLeFoll         |
+|  249       | 321          | fallouchery66   |
+|  237       | 30           | RadisQuiTweet   |
+|  214       | 1935         | VCommeVegan     |
+|  177       | 2990         | AnimaVeg        |
+|  159       | 11243        | L214            |
+|  145       | 1079         | boohvegan       |
+|  126       | 3637         | policedutweet   |
+|------------+--------------+-----------------|
+```
+
+## Les 15 comptes ayant le plus tweeté 
+```
+|-----------+--------------+------------------|
+|  Nb_tweet | Nb_Followers | Compte           |
+|-----------+--------------+------------------|
+|  1031     | 1690         | Inachiveg        |
+|  480      | 30           | RadisQuiTweet    |
+|  330      | 134          | MarieC_Vegan     |
+|  257      | 1935         | VCommeVegan      |
+|  249      | 658          | Fredbouba        |
+|  200      | 170          | _Hope_74         |
+|  174      | 2750         | GoVeganFree269   |
+|  167      | 2078         | VeganKings       |
+|  156      | 77           | theresemiket     |
+|  136      | 952          | TweetVeganTweet  |
+|  124      | 615          | wevegan          |
+|  106      | 321          | fallouchery66    |
+|  89       | 1001         | inner_force      |
+|  81       | 4555         | FarmVoice365     |
+|  80       | 788          | Da_Jimp          |
+|-----------+--------------+------------------|
+```
+
+## Les 15 comptes les plus mentionnés 
+```
+|------+------------------|
+|  Nb  | Compte           |
+|------+------------------|
+|  916 | SLeFoll          |
+|  907 | MarieC_vegan     |
+|  693 | VeganKings       |
+|  509 | Veganitosaurux   |
+|  455 | Fredbouba        |
+|  386 | Min_Agriculture  |
+|  335 | Maissane1993     |
+|  317 | AlexAumkara      |
+|  301 | wevegan          |
+|  259 | fallouchery66    |
+|  237 | Interbev_fr      |
+|  219 | MarieC_Vegan     |
+|  215 | VCommeVegan      |
+|  203 | fhollande        |
+|  189 | Touitocitron     |
+|------+------------------|
+```
+
+## Analyse du pic du 25/08 entre 10h00 et 12h00
+
+### Les 10 comptes les plus retweetés
+```
+|------------+--------------+-----------------|
+|  Nb_rtweet | Nb_Followers | Compte          |
+|------------+--------------+-----------------|
+|  345       | 134          | MarieC_Vegan    |
+|  231       | 658          | Fredbouba       |
+|  207       | 2078         | VeganKings      |
+|  190       | 671          | Veganitosaurux  |
+|  74        | 1935         | VCommeVegan     |
+|  73        | 59130        | SLeFoll         |
+|  49        | 1079         | boohvegan       |
+|  44        | 243          | WilkyMaloley    |
+|  41        | 657          | AlexAumkara     |
+|  40        | 321          | fallouchery66   |
+|------------+--------------+-----------------|
+```
+
+### Les 10 comptes ayant le plus tweeté
+```
+|-----------+--------------+----------------|
+|  Nb_tweet | Nb_Followers | Compte         |
+|-----------+--------------+----------------|
+|  297      | 1690         | Inachiveg      |
+|  163      | 134          | MarieC_Vegan   |
+|  124      | 30           | RadisQuiTweet  |
+|  71       | 1935         | VCommeVegan    |
+|  57       | 2078         | VeganKings     |
+|  47       | 352          | PeSSouZiX      |
+|  38       | 2739         | UnPortugais    |
+|  37       | 170          | _Hope_74       |
+|  33       | 658          | Fredbouba      |
+|  31       | 76           | cloyann        |
+|-----------+--------------+----------------|
+```
