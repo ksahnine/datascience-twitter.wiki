@@ -20,7 +20,7 @@ Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
 |-------+----------------------------|
 ```
 ## Courbe des tweets
-![Courbe des tweets](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/hashtag_vdf.png)
+[![Courbe des tweets](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/hashtag_vdf.png)](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/hashtag_vdf.png)
 
 ## Les 5 photos les plus diffusées
 ```
