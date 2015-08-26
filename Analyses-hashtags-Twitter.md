@@ -27,7 +27,7 @@ Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
 |---------+-------------------------------------------------|
 |  Nb occ | Photo                                           |
 |---------+-------------------------------------------------|
-|  82     | [](http://pbs.twimg.com/media/CNL6Zq_XAAENSS6.jpg)  |
+|  82     | http://pbs.twimg.com/media/CNL6Zq_XAAENSS6.jpg  |
 |  78     | http://pbs.twimg.com/media/CNPPnTqWwAAQEvf.jpg  |
 |  75     | http://pbs.twimg.com/media/CNPoEFuWIAA9fF4.jpg  |
 |  73     | http://pbs.twimg.com/media/CNPh_lbWUAAMghO.jpg  |
