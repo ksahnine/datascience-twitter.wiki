@@ -1,5 +1,3 @@
-# Analyse du hashtag `#viandesdefrance`
-
 ## Période
 Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
 
