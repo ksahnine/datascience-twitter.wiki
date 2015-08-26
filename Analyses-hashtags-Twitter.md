@@ -8,6 +8,7 @@ Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
 - Nb twittos : `1890`
 - Ratio : 5,2 tweets par utilisateur (c'est beaucoup...)
 - Canaux les plus utilisés :
+```
 |-------+----------------------------|
 |  Nb   | Source                     |
 |-------+----------------------------|
@@ -17,7 +18,7 @@ Du 2015-08-18 13:00:00 au 2015-08-26 21:00:00
 |  322  | Twitter for iPad           |
 |  157  | Twitter for Windows Phone  |
 |-------+----------------------------|
-
+```
 ## Courbe des tweets
 ![Courbe des tweets](https://raw.githubusercontent.com/ksahnine/datascience-twitter/master/img/hashtag_vdf.png)
 
